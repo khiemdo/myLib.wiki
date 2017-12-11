@@ -5,7 +5,6 @@ Welcome to the myLib wiki!
    1. Item 3a
    1. Item 3b
 
-<details>
+
 <summary>"Click to expand"</summary>
 this is hidden
-</details>
